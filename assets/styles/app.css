@@ -1,3 +1,20 @@
-body {
-    background-color: skyblue;
+html {
+    height: 100%;
+
+    body {
+        background-color: white;
+
+        header,
+        .form-wrapper,
+        .example-wrapper {
+            padding-top: 9.5rem;
+            padding-bottom: 6rem;
+        }
+
+        section {
+            padding-top: 9rem;
+            padding-bottom: 9rem;
+        }
+    }
 }
+

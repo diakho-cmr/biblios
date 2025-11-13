@@ -1,0 +1,20 @@
+{% extends 'base.html.twig' %}
+
+{% set action = app.current_route == 'app_admin_author_new' ? 'Ajout' : 'Édition' %}
+
+{% block title %}Ajout d'auteur{% endblock %}
+
+{% block body %}
+    <div class="form-wrapper w-50 m-auto">
+        <h1>{{ action }} d'auteur</h1>
+
+        {{ form_start(form) }}
+
+        {{ form_widget(form) }}
+        {# form_row(form.name, {label: 'Nom'}) #}
+        {# form_row(form.dateOfBirth, {label: 'Date de Naissance'}) #}
+
+        <button type="submit" class="btn btn-primary">Envoyer</button>
+        {{ form_end(form) }}
+    </div>
+{% endblock %}
